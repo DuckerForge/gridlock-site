@@ -1,0 +1,15 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls",
+      "delegate_permission/common.get_login_creds"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.gridlock.app",
+      "sha256_cert_fingerprints": [
+        "86:98:DD:5C:57:F6:42:2B:AE:FE:49:92:55:C7:F6:5E:8E:FE:F3:C9:65:4C:6E:4A:FD:C2:07:A4:5A:F6:33:06"
+      ]
+    }
+  }
+]
